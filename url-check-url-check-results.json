@@ -2,7 +2,7 @@
     "https://github.com/publiccodenet/url-check/tree/demo-bad-link/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-06 11:44:56.983595"
+            "200": "2026-12-07 13:07:28.878336"
         },
         "used": {
             "url-check": [
@@ -14,7 +14,7 @@
     "https://github.com/publiccodenet/url-check/tree/main/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-06 11:44:57.658362"
+            "200": "2026-12-07 13:07:30.204019"
         },
         "used": {
             "url-check": [
@@ -26,7 +26,7 @@
     "https://publiccodenet.github.io/publiccodenet-url-check/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-06 11:44:56.983641"
+            "200": "2026-12-07 13:07:28.878447"
         },
         "used": {
             "url-check": [
@@ -38,7 +38,7 @@
     "https://publiccodenet.github.io/url-check/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-06 11:44:57.124854"
+            "200": "2026-12-07 13:07:29.025627"
         },
         "used": {
             "url-check": [
@@ -53,7 +53,7 @@
     "https://publiccodenet.github.io/url-check/url-check-results.json": {
         "checks": {
             "status": 200,
-            "200": "2026-12-06 11:44:57.358252"
+            "200": "2026-12-07 13:07:29.293832"
         },
         "used": {
             "url-check": [
@@ -65,7 +65,7 @@
     "https://pypi.org/project/json5/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-06 11:44:56.983650"
+            "200": "2026-12-07 13:07:28.879537"
         },
         "used": {
             "url-check": [
@@ -77,7 +77,7 @@
     "https://standard.publiccode.net/AUTHORS": {
         "checks": {
             "status": 200,
-            "200": "2026-12-06 11:44:56.985403"
+            "200": "2026-12-07 13:07:28.879632"
         },
         "used": {
             "url-check": [
