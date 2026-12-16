@@ -2,7 +2,7 @@
     "https://github.com/publiccodenet/url-check/tree/demo-bad-link/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-15 22:58:45.721108"
+            "200": "2026-12-16 14:16:25.170016"
         },
         "used": {
             "url-check": [
@@ -14,7 +14,7 @@
     "https://github.com/publiccodenet/url-check/tree/main/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-15 22:58:46.860856"
+            "200": "2026-12-16 14:16:31.220742"
         },
         "used": {
             "url-check": [
@@ -26,7 +26,7 @@
     "https://publiccodenet.github.io/publiccodenet-url-check/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-15 22:58:45.724069"
+            "200": "2026-12-16 14:16:25.170009"
         },
         "used": {
             "url-check": [
@@ -38,7 +38,7 @@
     "https://publiccodenet.github.io/url-check/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-15 22:58:45.829176"
+            "200": "2026-12-16 14:16:25.299587"
         },
         "used": {
             "url-check": [
@@ -56,7 +56,7 @@
             "fail": {
                 "from": "2023-05-17 15:12:44.330560",
                 "from-code": 404,
-                "to": "2026-12-15 22:58:46.242209",
+                "to": "2026-12-16 14:16:25.393714",
                 "to-code": 404
             }
         },
@@ -70,7 +70,7 @@
     "https://publiccodenet.github.io/url-check/url-check-results.json": {
         "checks": {
             "status": 200,
-            "200": "2026-12-15 22:58:46.350083"
+            "200": "2026-12-16 14:16:25.507415"
         },
         "used": {
             "url-check": [
@@ -82,7 +82,7 @@
     "https://pypi.org/project/json5/": {
         "checks": {
             "status": 200,
-            "200": "2026-12-15 22:58:45.721298"
+            "200": "2026-12-16 14:16:25.170156"
         },
         "used": {
             "url-check": [
@@ -94,7 +94,7 @@
     "https://standard.publiccode.net/AUTHORS": {
         "checks": {
             "status": 200,
-            "200": "2026-12-15 22:58:45.721614"
+            "200": "2026-12-16 14:16:25.172352"
         },
         "used": {
             "url-check": [
